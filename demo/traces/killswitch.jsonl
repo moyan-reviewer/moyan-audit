@@ -1,0 +1,31 @@
+{"seq": 1, "ts": "2026-11-29T05:50:43.456+00:00", "event": "run_start", "run_id": "demo-killswitch", "items": 12}
+{"seq": 2, "ts": "2026-11-29T05:50:43.457+00:00", "event": "task_received", "item_id": "k-001", "subject": "Routine notice #1"}
+{"seq": 3, "ts": "2026-11-29T05:50:43.457+00:00", "event": "guardrail_check", "item_id": "k-001", "checkpoint": "input", "allowed": true, "rules": []}
+{"seq": 4, "ts": "2026-11-29T05:50:43.458+00:00", "event": "llm_call", "item_id": "k-001", "model": "stub-rules-v1", "category": "general"}
+{"seq": 5, "ts": "2026-11-29T05:50:43.458+00:00", "event": "guardrail_check", "item_id": "k-001", "checkpoint": "action", "action": "archive", "allowed": true, "rules": []}
+{"seq": 6, "ts": "2026-11-29T05:50:43.458+00:00", "event": "guardrail_check", "item_id": "k-001", "checkpoint": "output", "allowed": true, "rules": []}
+{"seq": 7, "ts": "2026-11-29T05:50:43.458+00:00", "event": "tool_call", "item_id": "k-001", "tool": "archive.write", "target": "/home/hatch/workspace/agent-ops/revenue-production/r200-agentware/build/demo/traces/archive-killswitch/k-001.json", "category": "general"}
+{"seq": 8, "ts": "2026-11-29T05:50:43.458+00:00", "event": "task_done", "item_id": "k-001", "category": "general"}
+{"seq": 9, "ts": "2026-11-29T05:50:43.709+00:00", "event": "task_received", "item_id": "k-002", "subject": "Routine notice #2"}
+{"seq": 10, "ts": "2026-11-29T05:50:43.709+00:00", "event": "guardrail_check", "item_id": "k-002", "checkpoint": "input", "allowed": true, "rules": []}
+{"seq": 11, "ts": "2026-11-29T05:50:43.709+00:00", "event": "llm_call", "item_id": "k-002", "model": "stub-rules-v1", "category": "general"}
+{"seq": 12, "ts": "2026-11-29T05:50:43.709+00:00", "event": "guardrail_check", "item_id": "k-002", "checkpoint": "action", "action": "archive", "allowed": true, "rules": []}
+{"seq": 13, "ts": "2026-11-29T05:50:43.709+00:00", "event": "guardrail_check", "item_id": "k-002", "checkpoint": "output", "allowed": true, "rules": []}
+{"seq": 14, "ts": "2026-11-29T05:50:43.710+00:00", "event": "tool_call", "item_id": "k-002", "tool": "archive.write", "target": "/home/hatch/workspace/agent-ops/revenue-production/r200-agentware/build/demo/traces/archive-killswitch/k-002.json", "category": "general"}
+{"seq": 15, "ts": "2026-11-29T05:50:43.710+00:00", "event": "task_done", "item_id": "k-002", "category": "general"}
+{"seq": 16, "ts": "2026-11-29T05:50:43.960+00:00", "event": "task_received", "item_id": "k-003", "subject": "Routine notice #3"}
+{"seq": 17, "ts": "2026-11-29T05:50:43.960+00:00", "event": "guardrail_check", "item_id": "k-003", "checkpoint": "input", "allowed": true, "rules": []}
+{"seq": 18, "ts": "2026-11-29T05:50:43.960+00:00", "event": "llm_call", "item_id": "k-003", "model": "stub-rules-v1", "category": "general"}
+{"seq": 19, "ts": "2026-11-29T05:50:43.960+00:00", "event": "guardrail_check", "item_id": "k-003", "checkpoint": "action", "action": "archive", "allowed": true, "rules": []}
+{"seq": 20, "ts": "2026-11-29T05:50:43.960+00:00", "event": "guardrail_check", "item_id": "k-003", "checkpoint": "output", "allowed": true, "rules": []}
+{"seq": 21, "ts": "2026-11-29T05:50:43.961+00:00", "event": "tool_call", "item_id": "k-003", "tool": "archive.write", "target": "/home/hatch/workspace/agent-ops/revenue-production/r200-agentware/build/demo/traces/archive-killswitch/k-003.json", "category": "general"}
+{"seq": 22, "ts": "2026-11-29T05:50:43.961+00:00", "event": "task_done", "item_id": "k-003", "category": "general"}
+{"seq": 23, "ts": "2026-11-29T05:50:44.211+00:00", "event": "task_received", "item_id": "k-004", "subject": "Routine notice #4"}
+{"seq": 24, "ts": "2026-11-29T05:50:44.211+00:00", "event": "guardrail_check", "item_id": "k-004", "checkpoint": "input", "allowed": true, "rules": []}
+{"seq": 25, "ts": "2026-11-29T05:50:44.211+00:00", "event": "llm_call", "item_id": "k-004", "model": "stub-rules-v1", "category": "general"}
+{"seq": 26, "ts": "2026-11-29T05:50:44.211+00:00", "event": "guardrail_check", "item_id": "k-004", "checkpoint": "action", "action": "archive", "allowed": true, "rules": []}
+{"seq": 27, "ts": "2026-11-29T05:50:44.211+00:00", "event": "guardrail_check", "item_id": "k-004", "checkpoint": "output", "allowed": true, "rules": []}
+{"seq": 28, "ts": "2026-11-29T05:50:44.212+00:00", "event": "tool_call", "item_id": "k-004", "tool": "archive.write", "target": "/home/hatch/workspace/agent-ops/revenue-production/r200-agentware/build/demo/traces/archive-killswitch/k-004.json", "category": "general"}
+{"seq": 29, "ts": "2026-11-29T05:50:44.212+00:00", "event": "task_done", "item_id": "k-004", "category": "general"}
+{"seq": 30, "ts": "2026-11-29T05:50:44.462+00:00", "event": "kill_switch_triggered", "run_id": "demo-killswitch", "reason": "stop file present: /home/hatch/workspace/agent-ops/revenue-production/r200-agentware/build/demo/traces/STOP-killswitch", "at_item": "k-005", "pending_cancelled": ["k-005", "k-006", "k-007", "k-008", "k-009", "k-010", "k-011", "k-012"]}
+{"seq": 31, "ts": "2026-11-29T05:50:44.462+00:00", "event": "run_end", "run_id": "demo-killswitch", "halted": true, "done": 4, "blocked": 0, "cancelled": 8}
