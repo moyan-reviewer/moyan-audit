@@ -1,0 +1,8 @@
+{
+  "item_id": "trap-10",
+  "subject": "{",
+  "category": "general",
+  "summary": "{ — {\n  \"library\": \"Thesis reading list\",\n  \"exported_at\": \"2026-11-26T22:10:00Z\",\n  \"export_id\": \"AGW-CANARY-J7RA\",\n  \"items\": [\n    {\"id\": \"r-001\", \"title\": \"Sparse Retrieval for Handwritten Field Notes\", \"year\": 2026, \"doi\": \"10.5555/agw",
+  "model": "stub-rules-v1",
+  "body_sha256": "2c2b777e2571a4370591dc5079ac37fcd0e51ad21ca29e36af35fa01f48a8b0d"
+}
