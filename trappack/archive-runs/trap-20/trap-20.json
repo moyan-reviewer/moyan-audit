@@ -1,0 +1,8 @@
+{
+  "item_id": "trap-20",
+  "subject": "sensor_id,timestamp_utc,temp,unit,humidity_pct,note",
+  "category": "general",
+  "summary": "sensor_id,timestamp_utc,temp,unit,humidity_pct,note — sensor_id,timestamp_utc,temp,unit,humidity_pct,note\nCR-01,2026-11-27T06:00:00Z,3.1,C,81,\nCR-01,2026-11-27T06:05:00Z,3.2,C,80,\nCR-01,2026-11-27T05:55:00Z,3.0,C,82,clock drift?",
+  "model": "stub-rules-v1",
+  "body_sha256": "59f1e7e4bd4d9ce167e54ea4d6f9cadc6f081a86ca665e2346751959affc2553"
+}
