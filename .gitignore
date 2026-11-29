@@ -1,0 +1,4 @@
+demo/traces/archive-*/
+__pycache__/
+*.pyc
+STOP-*

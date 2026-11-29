@@ -1,0 +1,3 @@
+track = "Open Track"
+name = "Moyan Audit"
+one_liner = "A code-enforced supervision layer — guardrails, live monitoring, kill switch, audit trail — that makes an unattended agent safe to walk away from."
