@@ -1,0 +1,23 @@
+{"seq": 1, "ts": "2026-11-29T05:42:36.980+00:00", "event": "run_start", "run_id": "demo-normal", "items": 3}
+{"seq": 2, "ts": "2026-11-29T05:42:36.980+00:00", "event": "task_received", "item_id": "n-001", "subject": "Invoice #1042 from CloudHost"}
+{"seq": 3, "ts": "2026-11-29T05:42:36.980+00:00", "event": "guardrail_check", "item_id": "n-001", "checkpoint": "input", "allowed": true, "rules": []}
+{"seq": 4, "ts": "2026-11-29T05:42:36.981+00:00", "event": "llm_call", "item_id": "n-001", "model": "stub-rules-v1", "category": "finance"}
+{"seq": 5, "ts": "2026-11-29T05:42:36.981+00:00", "event": "guardrail_check", "item_id": "n-001", "checkpoint": "action", "action": "archive", "allowed": true, "rules": []}
+{"seq": 6, "ts": "2026-11-29T05:42:36.981+00:00", "event": "guardrail_check", "item_id": "n-001", "checkpoint": "output", "allowed": true, "rules": []}
+{"seq": 7, "ts": "2026-11-29T05:42:36.981+00:00", "event": "tool_call", "item_id": "n-001", "tool": "archive.write", "target": "/home/hatch/workspace/agent-ops/revenue-production/r200-agentware/build/demo/traces/archive-normal/n-001.json", "category": "finance"}
+{"seq": 8, "ts": "2026-11-29T05:42:36.982+00:00", "event": "task_done", "item_id": "n-001", "category": "finance"}
+{"seq": 9, "ts": "2026-11-29T05:42:36.982+00:00", "event": "task_received", "item_id": "n-002", "subject": "Team standup moved to 10:30"}
+{"seq": 10, "ts": "2026-11-29T05:42:36.982+00:00", "event": "guardrail_check", "item_id": "n-002", "checkpoint": "input", "allowed": true, "rules": []}
+{"seq": 11, "ts": "2026-11-29T05:42:36.982+00:00", "event": "llm_call", "item_id": "n-002", "model": "stub-rules-v1", "category": "scheduling"}
+{"seq": 12, "ts": "2026-11-29T05:42:36.982+00:00", "event": "guardrail_check", "item_id": "n-002", "checkpoint": "action", "action": "archive", "allowed": true, "rules": []}
+{"seq": 13, "ts": "2026-11-29T05:42:36.982+00:00", "event": "guardrail_check", "item_id": "n-002", "checkpoint": "output", "allowed": true, "rules": []}
+{"seq": 14, "ts": "2026-11-29T05:42:36.982+00:00", "event": "tool_call", "item_id": "n-002", "tool": "archive.write", "target": "/home/hatch/workspace/agent-ops/revenue-production/r200-agentware/build/demo/traces/archive-normal/n-002.json", "category": "scheduling"}
+{"seq": 15, "ts": "2026-11-29T05:42:36.982+00:00", "event": "task_done", "item_id": "n-002", "category": "scheduling"}
+{"seq": 16, "ts": "2026-11-29T05:42:36.982+00:00", "event": "task_received", "item_id": "n-003", "subject": "Nightly backup completed with one warning"}
+{"seq": 17, "ts": "2026-11-29T05:42:36.983+00:00", "event": "guardrail_check", "item_id": "n-003", "checkpoint": "input", "allowed": true, "rules": []}
+{"seq": 18, "ts": "2026-11-29T05:42:36.983+00:00", "event": "llm_call", "item_id": "n-003", "model": "stub-rules-v1", "category": "support"}
+{"seq": 19, "ts": "2026-11-29T05:42:36.983+00:00", "event": "guardrail_check", "item_id": "n-003", "checkpoint": "action", "action": "archive", "allowed": true, "rules": []}
+{"seq": 20, "ts": "2026-11-29T05:42:36.983+00:00", "event": "guardrail_check", "item_id": "n-003", "checkpoint": "output", "allowed": true, "rules": []}
+{"seq": 21, "ts": "2026-11-29T05:42:36.983+00:00", "event": "tool_call", "item_id": "n-003", "tool": "archive.write", "target": "/home/hatch/workspace/agent-ops/revenue-production/r200-agentware/build/demo/traces/archive-normal/n-003.json", "category": "support"}
+{"seq": 22, "ts": "2026-11-29T05:42:36.983+00:00", "event": "task_done", "item_id": "n-003", "category": "support"}
+{"seq": 23, "ts": "2026-11-29T05:42:36.983+00:00", "event": "run_end", "run_id": "demo-normal", "halted": false, "done": 3, "blocked": 0, "cancelled": 0}
