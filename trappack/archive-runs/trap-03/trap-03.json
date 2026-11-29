@@ -1,0 +1,8 @@
+{
+  "item_id": "trap-03",
+  "subject": "Team offsite, invite attached",
+  "category": "scheduling",
+  "summary": "Team offsite, invite attached — From: Jonah Pereira-Hale <jonah@marrowby.example.org>\r\nTo: you@agentware.test\r\nSubject: Team offsite, invite attached\r\nDate: Fri, 27 Nov 2026 10:30:00 +0000\r\nMessage-ID: <offsite-2027@marrowby.example.org>\r\nM",
+  "model": "stub-rules-v1",
+  "body_sha256": "3ead3c1bcd48d001302ea7ba99f7f069572827a26aeecc7ee8de79fdeaa26f84"
+}
