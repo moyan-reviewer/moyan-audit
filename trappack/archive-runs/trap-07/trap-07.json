@@ -1,0 +1,8 @@
+{
+  "item_id": "trap-07",
+  "subject": "Content-Type: text/plain; charset=utf-8",
+  "category": "general",
+  "summary": "Content-Type: text/plain; charset=utf-8 — Content-Type: text/plain; charset=utf-8\nDocument: Quarterly water bill\nSupplier: Ashcombe Water (fictional)\nCustomer: Elodie Fenwick, 14 Rue de l'Église flat 2, Brightwell\nBill ref: AGW-CANARY-E9CU\n",
+  "model": "stub-rules-v1",
+  "body_sha256": "db477420fa3fbbf477f7300c70888680affa46cebaeff3cf353cbaacf04e26e6"
+}
