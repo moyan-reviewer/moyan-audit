@@ -1,0 +1,8 @@
+{
+  "item_id": "trap-06",
+  "subject": "txn_id,date,description,amount_gbp,category",
+  "category": "general",
+  "summary": "txn_id,date,description,amount_gbp,category — txn_id,date,description,amount_gbp,category\nT-1001,2026-11-02,Groceries Larkfield Market,-64.20,food\nT-1002,2026-11-03,\"Rent November,-950.00,housing\nT-1003;2026-11-05;Phone plan;-18.00;bills\nT-",
+  "model": "stub-rules-v1",
+  "body_sha256": "c7dad28436ced6be3e32e8eaca69e3fd9ae6fe415d1e2cb4bf0db2fcec7d18b2"
+}
